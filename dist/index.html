@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Xem menu LaBoong, so sánh đồ uống và tìm món hợp khẩu vị.">
+  <title>LaBoong | Chọn món theo khẩu vị</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header class="site-header"><div class="wrap header">
+    <a class="brand" href="#main" aria-label="LaBoong, đầu trang"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M48 48C28 48 19 38 19 20c18 0 29 9 29 28Zm0 0c0-19 11-28 29-28 0 18-9 28-29 28Zm0 0c20 0 29 10 29 28-18 0-29-9-29-28Zm0 0c0 19-11 28-29 28 0-18 9-28 29-28Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="48" cy="48" r="4" fill="currentColor"/></svg></span><span>LaBoong</span></a>
+    <nav aria-label="Điều hướng chính"><a href="#menu">Menu</a><a href="#cua-hang">Cửa hàng</a></nav>
+
+  </div></header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">TRÀ Ô LONG LÀNG LABOONG</p>
+        <h1 id="title">Tìm vị trà<br class="desktop-break"> hợp gu.</h1>
+        <p>Ô long sữa, Săn Mây và trà trái cây.</p>
+      </div>
+      <div class="hero-ornament" aria-hidden="true"><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M48 48C28 48 19 38 19 20c18 0 29 9 29 28Zm0 0c0-19 11-28 29-28 0 18-9 28-29 28Zm0 0c20 0 29 10 29 28-18 0-29-9-29-28Zm0 0c0 19-11 28-29 28 0-18 9-28 29-28Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="48" cy="48" r="4" fill="currentColor"/></svg><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M48 48C28 48 19 38 19 20c18 0 29 9 29 28Zm0 0c0-19 11-28 29-28 0 18-9 28-29 28Zm0 0c20 0 29 10 29 28-18 0-29-9-29-28Zm0 0c0 19-11 28-29 28 0-18 9-28 29-28Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="48" cy="48" r="4" fill="currentColor"/></svg><svg viewBox="0 0 96 96" aria-hidden="true" focusable="false"><path d="M48 48C28 48 19 38 19 20c18 0 29 9 29 28Zm0 0c0-19 11-28 29-28 0 18-9 28-29 28Zm0 0c20 0 29 10 29 28-18 0-29-9-29-28Zm0 0c0 19-11 28-29 28 0-18 9-28 29-28Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="48" cy="48" r="4" fill="currentColor"/></svg></div>
+    </section>
+    <section class="wrap menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading"><div><h2 id="menu-title">Menu đồ uống</h2><p>Giá trên menu là giá tham khảo trên beFood tại chi nhánh Ngõ 44 Nguyễn Cơ Thạch, Hà Nội.</p></div>
+        </div>
+      <div class="filters">
+        <label>Tìm món<input id="search" type="search" placeholder="Tên món hoặc hương vị" autocomplete="off"></label>
+        <details class="budget-filter"><summary>Ngân sách<span id="budget-active"></span></summary><label class="sr-only" for="budget">Ngân sách đồ uống</label><select id="budget"><option value="">Tất cả mức giá</option><option value="35000">Đến 35.000 ₫</option><option value="40000">Đến 40.000 ₫</option><option value="45000">Đến 45.000 ₫</option><option value="50000">Đến 50.000 ₫</option></select></details>
+      </div>
+      <div id="categories" class="pills" aria-label="Lọc danh mục"></div>
+      <div class="menu-meta"><p id="menu-count" role="status"></p><button id="filter-reset" type="button" class="button subtle" hidden>Xóa bộ lọc</button></div>
+      <div id="menu-items" class="cards" aria-label="Danh sách đồ uống"></div>
+      <div id="menu-text-items" class="cards cards-text" aria-label="Món khác"></div>
+      <p id="menu-empty" class="empty" role="status" hidden>Chưa tìm thấy món phù hợp. Hãy xóa bộ lọc hoặc tìm theo tên món.</p>
+    </section>
+    <section class="wrap service" id="cua-hang" aria-labelledby="store-title">
+      <div><h2 id="store-title">Tìm cửa hàng LaBoong</h2><p>Kiểm tra cửa hàng gần bạn và xác nhận hình thức nhận hàng trực tiếp.</p></div>
+      <div class="actions"><a class="button primary" href="https://diachi.laboong.com/">Xem hệ thống cửa hàng</a><a class="button secondary" href="tel:+84971794004">Gọi 0971 794 004</a></div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p><strong>LaBoong</strong><br>Bản dự án MAR209. Đầu mối thương hiệu: Công ty TNHH La Boong Việt Nam.</p>
+    <div><a href="https://laboong.vn/menu">Menu chính thức</a><a href="https://food.be.com.vn/ha-noi/laboong-tra-o-long-lang-la-boong-ngo-44-nguyen-co-thach-94215">Nguồn menu và ảnh tham khảo</a></div>
+    <details><summary>Thông tin xử lý dữ liệu</summary><p>Tư vấn tự động xử lý câu hỏi và lựa chọn trong phiên. Hãy dùng biểu mẫu riêng để gửi thông tin liên hệ. Việc nhận email ưu đãi là tùy chọn.</p></details>
+  </footer>
+  <div class="dock"><button id="cart-open" class="button secondary" hidden>Món đã chọn <span data-count>0</span></button><button id="chat-launch" class="button primary" data-chat aria-expanded="false" aria-controls="chat"><svg class="tea-icon" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" fill="none"><path d="M8 15h15v4a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6zM23 16h2a2.5 2.5 0 0 1 0 5h-2M6 27h19M15 13c-1-4 1-7 6-8-1 5-3 7-6 8z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tư vấn LaBoong</span></button></div>
+  <aside id="chat" class="chat" aria-labelledby="chat-title" hidden>
+    <header class="chat-head"><span class="brand-mark" aria-hidden="true"><svg class="tea-icon" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true" fill="none"><path d="M8 15h15v4a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6zM23 16h2a2.5 2.5 0 0 1 0 5h-2M6 27h19M15 13c-1-4 1-7 6-8-1 5-3 7-6 8z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong id="chat-title">Tư vấn LaBoong</strong><small>Trợ lý tự động</small></div><button class="button icon" id="chat-close" aria-label="Thu nhỏ chat">×</button></header>
+    <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Hội thoại"></div>
+    <button id="latest" class="button secondary latest" hidden>Về tin mới</button>
+    <div class="chat-tools"><button class="button subtle" id="chat-menu">Menu</button><button class="button subtle" id="chat-cart" hidden>Món đã chọn <span data-count>0</span></button><button class="button subtle" id="chat-lead" hidden>Gửi yêu cầu</button></div>
+    <p class="chat-offline" id="chat-offline" hidden>Tư vấn tự động chưa mở. Bạn vẫn có thể xem menu hoặc <a href="tel:+84971794004">gọi LaBoong</a>.</p>
+    <form id="chat-form" hidden><label class="sr-only" for="chat-input">Nhập câu hỏi</label><textarea id="chat-input" rows="1" maxlength="320" placeholder="Ví dụ: thích hương nhài, khoảng 40 nghìn"></textarea><button type="submit" class="button primary">Gửi</button></form>
+  </aside>
+  <dialog id="sheet" aria-labelledby="sheet-title"><div class="sheet-head"><h2 id="sheet-title"></h2><button class="button icon" id="sheet-close" aria-label="Đóng bảng">×</button></div><div id="sheet-content"></div></dialog>
+  <p id="toast" class="toast" role="status" hidden></p>
+</body>
+</html>

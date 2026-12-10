@@ -1,0 +1,8 @@
+{
+  "name": "laboong",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server/index.mjs", "dev": "node server/index.mjs", "test": "node --test server/*.test.mjs" },
+  "dependencies": { "openai": "7.71.0" }
+}
